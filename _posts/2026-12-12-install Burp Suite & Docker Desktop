@@ -1,0 +1,24 @@
+# 11기 1주차 Part 2
+
+## Prerequisites
+>**Burp Suite**  
+https://portswigger.net/burp/communitydownload
+
+>**Docker Desktop**  
+https://www.docker.com/products/docker-desktop
+
+## Issue
+지원하지 않는 에디션 및 버전
+
+```shell
+Edition: Windows 10 IoT Enterprise LTSC
+Version: 21H2 
+```
+
+## Trouble Shooting
+[Reddit 원본 댓글](https://www.reddit.com/r/docker/comments/1prxfo6/comment/ohfa8yy/?tl=ko)
+
+<blockquote class="reddit-embed-bq" data-embed-height="500">
+  <a href="https://www.reddit.com/r/docker/comments/1prxfo6/comment/ohfa8yy/">Comment</a>
+</blockquote>
+<script async src="https://embed.reddit.com/widgets.js" charset="UTF-8"></script>
