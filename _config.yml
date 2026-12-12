@@ -99,7 +99,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar: "cyverro9/cyverro9.github.io/assets/avatars/PLEASE CALL SECURITY!.gif"
+avatar: /assets/avatars/office.gif
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
