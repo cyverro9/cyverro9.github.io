@@ -1,8 +1,8 @@
 # Prerequisites
->**Burp Suite**  
+> **Burp Suite**  
 https://portswigger.net/burp/communitydownload
 
->**Docker Desktop**  
+> **Docker Desktop**  
 https://www.docker.com/products/docker-desktop
 
 # Issues
@@ -29,10 +29,14 @@ Version: 21H2
 도움이 됐으면 좋겠네.
 ```
 
-## Summary
-1. cmd -> regedit
-2. HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\WindowsNT\CurrentVersion 이동
-3. CurrentBuild, CurrentBuildNumber, DisplayVersion 키 값 백업
-4. CurrentBuild, CurrentBuildNumber 키 값 변경 -> 19045
-5. DisplayVersion 키 값 변경 -> 22H2
-6. Docker Desktop 설치 후 키 값 원상복구
+<div style="background-color: #1f3323; border-radius: 8px; padding: 16px 20px; color: #e2e8e4; line-height: 1.7; margin: 16px 0;">
+  <div style="color: #3fb950; font-weight: bold; margin-bottom: 8px;">💡 요약</div>
+  <ol style="margin: 0; padding-left: 20px;">
+    <li><code>cmd</code> → <code>regedit</code></li>
+    <li><code>HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\WindowsNT\CurrentVersion</code> 이동</li>
+    <li><code>CurrentBuild</code>, <code>CurrentBuildNumber</code>, <code>DisplayVersion</code> 키 값 백업</li>
+    <li><code>CurrentBuild</code>, <code>CurrentBuildNumber</code> 키 값 변경 → <code>19045</code></li>
+    <li><code>DisplayVersion</code> 키 값 변경 → <code>22H2</code></li>
+    <li>Docker Desktop 설치 후 키 값 원상복구</li>
+  </ol>
+</div>
