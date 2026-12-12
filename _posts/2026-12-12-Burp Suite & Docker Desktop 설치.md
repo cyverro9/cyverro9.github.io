@@ -1,5 +1,4 @@
 # Prerequisites
----
 >**Burp Suite**  
 https://portswigger.net/burp/communitydownload
 
@@ -7,7 +6,6 @@ https://portswigger.net/burp/communitydownload
 https://www.docker.com/products/docker-desktop
 
 # Issues
----
 지원하지 않는 에디션 및 버전
 
 ```
@@ -16,7 +14,6 @@ Version: 21H2
 ```
 
 # Troubleshooting
----
 [Reddit 원본 댓글](https://www.reddit.com/r/docker/comments/1prxfo6/comment/ohfa8yy/?tl=ko)
 
 ```
@@ -32,6 +29,7 @@ Version: 21H2
 도움이 됐으면 좋겠네.
 ```
 
+## Summary
 1. cmd -> regedit
 2. HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\WindowsNT\CurrentVersion 이동
 3. CurrentBuild, CurrentBuildNumber, DisplayVersion 키 값 백업
