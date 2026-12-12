@@ -1,24 +1,22 @@
-# Burp Suite, Docker Desktop 설치
-
-## Prerequisites
+# Prerequisites
 >**Burp Suite**  
 https://portswigger.net/burp/communitydownload
 
 >**Docker Desktop**  
 https://www.docker.com/products/docker-desktop
 
-## Issues
+# Issues
 지원하지 않는 에디션 및 버전
 
-```shell
+```
 Edition: Windows 10 IoT Enterprise LTSC
 Version: 21H2 
 ```
 
-## Troubleshooting
+# Troubleshooting
 [Reddit 원본 댓글](https://www.reddit.com/r/docker/comments/1prxfo6/comment/ohfa8yy/?tl=ko)
 
-```shell
+```
 이게 아직 너한테도 문제인지 모르겠는데, 내가 했던 방법은 이거야:
 
 1. 레지스트리 편집기 열기 ([win]+[r] 누르고 'regedit' 입력)
